@@ -19,9 +19,11 @@ export function ExperienceCard({ experience, isLast = false }: ExperienceCardPro
           {periodText}
         </p>
 
-        <p className="mt-3 text-sm text-gray-700 leading-relaxed">
-          {experience.description}
-        </p>
+        {experience.description && (
+          <p className="mt-3 text-sm text-gray-700 leading-relaxed">
+            {experience.description}
+          </p>
+        )}
 
         {experience.responsibilities.length > 0 && (
           <ul className="mt-3 space-y-1.5 text-sm text-gray-600">
