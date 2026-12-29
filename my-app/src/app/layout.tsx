@@ -13,18 +13,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nickzad Pratama — Full Stack Developer & Data Specialist",
+  title: "Nickzad Pratama — Full Stack Developer",
   description:
-    "Portofolio Nickzad Pratama, Full Stack JavaScript Developer & Data Specialist berbasis di Jakarta Timur. Berpengalaman di React, Next.js, Node.js, dan Data Engineering.",
+    "Full Stack Developer specializing in the JavaScript and TypeScript ecosystem (React, Next.js, Node.js) with hands-on experience in Python automation and AI benchmark engineering.",
   keywords: [
     "Nickzad Pratama",
     "Full Stack Developer",
     "JavaScript",
     "React",
     "Next.js",
-    "Data Engineer",
-    "Data Specialist",
-    "Portofolio",
+    "TypeScript",
+    "Node.js",
+    "Python",
+    "Portfolio",
   ],
 };
 
@@ -35,7 +36,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="id"
+      lang="en"
       className={`${geistSans.variable} ${geistMono.variable} scroll-smooth antialiased`}
     >
       <body className="min-h-full font-sans bg-white text-gray-900">{children}</body>

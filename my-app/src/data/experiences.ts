@@ -3,11 +3,11 @@ import type { Experience } from "@/types";
 export const experiences: readonly Experience[] = [
   {
     id: "ai-python-engineer-lilt",
-    company: "LILT",
     role: "AI & Python Engineer (Freelance)",
+    company: "LILT",
     startDate: "2026-11",
     endDate: null,
-    period: "November 2026 — Sekarang",
+    period: "Nov 2026 - Present",
     responsibilities: [
       "Developed and calibrated localized Indonesian domain and coding evaluation tasks across multiple AI projects, building deterministic Python data generators, reference solutions, and containerized Docker runtime environments.",
       "Authored structured domain guidelines, evaluation rubrics, and reusable skill specifications (SKILL.md) alongside Python verification utilities to test frontier LLM coding and reasoning capabilities.",
@@ -16,62 +16,48 @@ export const experiences: readonly Experience[] = [
   },
   {
     id: "data-engineer-tazbiya",
-    company: "Tazbiya Brand",
     role: "Data Engineer",
+    company: "Tazbiya Brand",
     startDate: "2025-05",
     endDate: "2026-06",
-    period: "Mei 2025 — Juni 2026",
-    description:
-      "Membangun dan mengelola pipeline data untuk kebutuhan bisnis dan analitik.",
+    period: "May 2025 - Jun 2026",
     responsibilities: [
-      "Merancang dan mengimplementasi data pipeline menggunakan Apache Airflow",
-      "Mengelola database dan optimasi query untuk performa tinggi",
-      "Kolaborasi dengan tim bisnis untuk kebutuhan data reporting",
+      "Developed custom Python scripts and backend workflows to automate reporting processes, applying programming logic to scale business operations.",
+      "Integrated internal databases with external websites and APIs to ensure seamless data flow and monitor business metrics in real-time.",
     ],
   },
   {
     id: "data-analyst-mhb",
-    company: "PT Mitra Hasil Bumi",
     role: "Data Analyst",
+    company: "PT Mitra Hasil Bumi",
     startDate: "2025-01",
     endDate: "2025-05",
-    period: "Januari 2025 — Mei 2025",
-    description:
-      "Menganalisis data HR untuk mendukung pengambilan keputusan strategis.",
+    period: "Jan 2025 - May 2025",
     responsibilities: [
-      "Analisis data karyawan dan pembuatan dashboard HR",
-      "Automasi proses reporting menggunakan Python dan SQL",
-      "Penyusunan laporan berkala untuk manajemen",
+      "Designed and deployed internal data-entry and tracking applications using AppSheet and Google Workspace to digitize and streamline operational administration workflows.",
+      "Structured, cleaned, and analyzed operational datasets collected through internal tools to support recurring reporting and data-driven decision-making.",
     ],
   },
   {
     id: "senior-data-analyst-cyberindo",
-    company: "PT Cyberindo Aditama",
     role: "Senior Data Analyst",
+    company: "PT Cyberindo Aditama",
     startDate: "2024-03",
     endDate: "2024-09",
-    period: "Maret 2024 — September 2024",
-    description:
-      "Memimpin tim analisis data dan mengembangkan solusi business intelligence.",
+    period: "Mar 2024 - Sep 2024",
     responsibilities: [
-      "Memimpin inisiatif data analysis untuk berbagai proyek",
-      "Mengembangkan model data dan dashboard untuk stakeholder",
-      "Mentoring junior analyst dalam best practices",
+      "Queried and analyzed 400,000+ customer records using complex SQL queries to identify churn patterns and deliver actionable data insights to management.",
     ],
   },
   {
     id: "risk-management-analyst-woori",
-    company: "Bank Woori Saudara",
     role: "Risk Management Analyst",
+    company: "Bank Woori Saudara",
     startDate: "2021-08",
     endDate: "2024-03",
-    period: "Agustus 2021 — Maret 2024",
-    description:
-      "Mengelola analisis risiko dan compliance di sektor perbankan.",
+    period: "Aug 2021 - Mar 2024",
     responsibilities: [
-      "Analisis risiko kredit dan operasional",
-      "Penyusunan laporan risiko untuk regulasi perbankan",
-      "Implementasi framework manajemen risiko",
+      "Utilized Python and advanced Excel macros to construct financial projection tools and automate recurring credit risk analysis.",
     ],
   },
-] as const;
+];
