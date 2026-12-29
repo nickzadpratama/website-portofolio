@@ -85,7 +85,7 @@ export interface Experience {
   readonly startDate: string;
   readonly endDate: string | null;
   readonly period?: string;
-  readonly description: string;
+  readonly description?: string;
   readonly responsibilities: readonly string[];
 }
 
@@ -96,6 +96,7 @@ export interface Education {
   readonly institution: string;
   readonly degree: string;
   readonly field: string;
+  readonly focus?: string;
   readonly period?: string;
   readonly startYear?: number;
   readonly endYear?: number | null;

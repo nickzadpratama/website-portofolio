@@ -10,6 +10,16 @@ export const education: readonly Education[] = [
     endYear: 2020,
   },
   {
+    institution: "Enigma Camp",
+    degree: "Bootcamp",
+    field: "Java Programming",
+    focus:
+      "Java, Object-Oriented Programming (OOP), backend fundamentals, and relational databases.",
+    period: "September 2024 — Januari 2025",
+    startYear: 2024,
+    endYear: 2025,
+  },
+  {
     institution: "Hacktiv8",
     degree: "Bootcamp",
     field: "Full Stack JavaScript",

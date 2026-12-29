@@ -16,6 +16,9 @@ export function EducationCard({ education }: EducationCardProps) {
       {periodText && (
         <p className="mt-1 text-sm text-gray-500">{periodText}</p>
       )}
+      {education.focus && (
+        <p className="mt-3 text-sm text-gray-600">Focus: {education.focus}</p>
+      )}
     </div>
   );
 }

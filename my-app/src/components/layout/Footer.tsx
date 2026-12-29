@@ -1,16 +1,17 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useSyncExternalStore } from "react";
 import { Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/Icons";
 import { profile } from "@/data/profile";
 
-export function Footer() {
-  const [year, setYear] = useState<number>(2025);
+const subscribe = () => () => {};
+const getYear = () => new Date().getFullYear();
+// Nilai tetap untuk HTML prerender; browser menggantinya dengan tahun berjalan.
+const getServerYear = () => 2026;
 
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+export function Footer() {
+  const year = useSyncExternalStore(subscribe, getYear, getServerYear);
 
   return (
     <footer className="border-t border-gray-200 bg-white py-8">
