@@ -5,7 +5,7 @@ export const projects: readonly Project[] = [
     id: "ecommerce-nextjs",
     title: "E-commerce Platform",
     description:
-      "Platform e-commerce full-stack dengan fitur keranjang belanja, manajemen produk, dan sistem pembayaran.",
+      "Aplikasi web e-commerce responsif untuk manajemen produk, dengan navigasi dan autentikasi pengguna.",
     imageUrl: "/images/ecommerce.png",
     liveUrl: "https://ecommerce-nickzad.vercel.app/",
     techStack: [
@@ -14,16 +14,16 @@ export const projects: readonly Project[] = [
       { name: "MongoDB" },
     ],
     highlights: [
-      "Server-side rendering untuk SEO optimal",
-      "Integrasi payment gateway",
-      "Dashboard admin untuk manajemen produk",
+      "Antarmuka interaktif dengan Next.js dan TypeScript",
+      "Backend MongoDB untuk penyimpanan data produk",
+      "Autentikasi untuk kontrol akses pengguna",
     ],
   },
   {
     id: "instagroom-mobile",
     title: "Instagroom Mobile",
     description:
-      "Aplikasi mobile untuk layanan grooming dengan fitur booking, review, dan profil penyedia layanan.",
+      "Aplikasi media sosial lintas platform untuk Android dan iOS dengan fitur posting foto, pencarian pengguna, like, dan follow.",
     imageUrl: "/images/ig.png",
     liveUrl:
       "https://expo.dev/accounts/nickzad/projects/instagram/builds/a9fac095-cf3e-4ce6-aedd-a938038f379b",
@@ -33,16 +33,16 @@ export const projects: readonly Project[] = [
       { name: "GraphQL" },
     ],
     highlights: [
-      "Cross-platform (iOS & Android)",
-      "Real-time booking system",
-      "GraphQL API integration",
+      "Unggah dan jelajahi postingan foto di Android dan iOS",
+      "Pencarian pengguna serta interaksi like dan follow",
+      "GraphQL API dengan caching Redis untuk mempercepat pengambilan data",
     ],
   },
   {
     id: "football-profile",
     title: "Football Profile",
     description:
-      "Aplikasi web profil pemain sepak bola dengan integrasi AI untuk analisis data pemain.",
+      "Aplikasi web profil klub sepak bola Indonesia dengan integrasi AI agent dan autentikasi OAuth 2.0.",
     imageUrl: "/images/football.png",
     liveUrl: "https://indonesian-football-profile.vercel.app/",
     techStack: [
@@ -51,9 +51,9 @@ export const projects: readonly Project[] = [
       { name: "Gemini AI" },
     ],
     highlights: [
-      "Integrasi Gemini AI untuk analisis",
-      "Visualisasi statistik pemain",
-      "RESTful API backend",
+      "Integrasi Gemini AI agent untuk fitur berbantuan AI",
+      "Tampilan profil klub dengan komponen React yang reusable",
+      "Backend Node.js dan Express.js dengan login Google dan Facebook (OAuth 2.0)",
     ],
   },
   {
