@@ -10,16 +10,16 @@ export function cn(...inputs: ClassValue[]): string {
 }
 
 /**
- * Format tanggal dari "YYYY-MM" menjadi "Bulan YYYY" dalam Bahasa Indonesia.
- * Jika null, kembalikan "Sekarang".
+ * Format tanggal dari "YYYY-MM" menjadi "Mon YYYY" (mis. "Nov 2026").
+ * Jika null, kembalikan "Present".
  */
 export function formatDate(date: string | null): string {
-  if (!date) return "Sekarang";
+  if (!date) return "Present";
 
   const [year, month] = date.split("-");
   const months = [
-    "Januari", "Februari", "Maret", "April", "Mei", "Juni",
-    "Juli", "Agustus", "September", "Oktober", "November", "Desember",
+    "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+    "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
   ];
 
   return `${months[parseInt(month, 10) - 1]} ${year}`;

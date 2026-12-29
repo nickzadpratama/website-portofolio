@@ -8,7 +8,7 @@ export function ContactSection() {
     <SectionWrapper
       id="contact"
       title="Get In Touch"
-      subtitle="Tertarik untuk berkolaborasi? Jangan ragu untuk menghubungi saya."
+      subtitle="Interested in working together? Feel free to reach out."
     >
       <div className="mx-auto max-w-xl text-center">
         <div className="mt-8 space-y-4">
@@ -32,7 +32,7 @@ export function ContactSection() {
             href={`mailto:${profile.contact.email}`}
           >
             <Mail className="mr-2 h-4 w-4" />
-            Kirim Email
+            Send Email
           </Button>
         </div>
       </div>

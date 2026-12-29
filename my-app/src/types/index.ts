@@ -5,15 +5,6 @@
 
 // ----- Enums & Union Types -----
 
-/** Kategori skill yang tersedia */
-export type SkillCategory =
-  | "Frontend"
-  | "Backend"
-  | "Mobile"
-  | "Database"
-  | "Data Engineering"
-  | "DevOps & Tools";
-
 /** Varian tombol */
 export type ButtonVariant = "primary" | "outline" | "ghost";
 
@@ -51,7 +42,7 @@ export interface Skill {
 
 /** Grup skill berdasarkan kategori */
 export interface SkillGroup {
-  readonly category: SkillCategory;
+  readonly category: string;
   readonly skills: readonly Skill[];
 }
 
@@ -62,16 +53,24 @@ export interface TechTag {
   readonly name: string;
 }
 
+/** Tombol tautan di kartu proyek */
+export interface ProjectLink {
+  readonly label: string;
+  readonly href: string;
+}
+
 /** Data satu proyek portofolio */
 export interface Project {
   readonly id: string;
   readonly title: string;
+  readonly period: string;
   readonly description: string;
   readonly imageUrl: string;
+  /** Tujuan saat gambar atau judul proyek diklik */
+  readonly liveUrl: string;
+  readonly highlights: readonly string[];
   readonly techStack: readonly TechTag[];
-  readonly liveUrl?: string;
-  readonly repoUrl?: string;
-  readonly highlights?: readonly string[];
+  readonly links: readonly ProjectLink[];
 }
 
 // ----- Experience -----
@@ -93,13 +92,11 @@ export interface Experience {
 
 /** Data pendidikan formal */
 export interface Education {
+  readonly program: string;
   readonly institution: string;
-  readonly degree: string;
-  readonly field: string;
+  readonly period: string;
   readonly focus?: string;
-  readonly period?: string;
-  readonly startYear?: number;
-  readonly endYear?: number | null;
+  readonly transcriptUrl?: string;
 }
 
 /** Data sertifikasi profesional */

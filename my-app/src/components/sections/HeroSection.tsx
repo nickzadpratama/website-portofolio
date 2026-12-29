@@ -18,8 +18,8 @@ export function HeroSection() {
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-lg text-gray-600 md:text-xl">
-          Membangun solusi digital yang elegan dengan teknologi modern — dari
-          aplikasi web full-stack hingga data pipeline yang andal.
+          Building scalable web and mobile applications, backend architectures,
+          and data-intensive platforms.
         </p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -28,7 +28,7 @@ export function HeroSection() {
             Download Resume
           </Button>
           <Button variant="outline" href="#contact">
-            Hubungi Saya
+            Contact Me
           </Button>
         </div>
       </div>

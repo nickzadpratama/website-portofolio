@@ -5,7 +5,7 @@ import type { ExperienceCardProps } from "@/types";
 export function ExperienceCard({ experience, isLast = false }: ExperienceCardProps) {
   const periodText =
     experience.period ??
-    `${formatDate(experience.startDate)} — ${formatDate(experience.endDate)}`;
+    `${formatDate(experience.startDate)} - ${formatDate(experience.endDate)}`;
 
   return (
     <div className={cn("relative pl-8", !isLast && "border-l-2 border-gray-200 pb-8")}>
