@@ -7,7 +7,7 @@ export const projects: readonly Project[] = [
     description:
       "Platform e-commerce full-stack dengan fitur keranjang belanja, manajemen produk, dan sistem pembayaran.",
     imageUrl: "/images/ecommerce.png",
-    liveUrl: "https://nickzz-git-main-nickz1.vercel.app/",
+    liveUrl: "https://ecommerce-nickzad.vercel.app/",
     techStack: [
       { name: "Next.js" },
       { name: "TypeScript" },
@@ -44,7 +44,7 @@ export const projects: readonly Project[] = [
     description:
       "Aplikasi web profil pemain sepak bola dengan integrasi AI untuk analisis data pemain.",
     imageUrl: "/images/football.png",
-    liveUrl: "https://ip-nickzadpratama-uxyd.vercel.app",
+    liveUrl: "https://indonesian-football-profile.vercel.app/",
     techStack: [
       { name: "React" },
       { name: "Express.js" },
@@ -62,7 +62,7 @@ export const projects: readonly Project[] = [
     description:
       "Content Management System untuk platform pencarian kos-kosan dengan fitur CRUD lengkap.",
     imageUrl: "/images/public.png",
-    liveUrl: "https://papikos-5v7s.vercel.app/",
+    liveUrl: "https://papikos-public.vercel.app/",
     techStack: [
       { name: "React" },
       { name: "Node.js" },
